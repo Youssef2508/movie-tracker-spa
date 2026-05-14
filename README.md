@@ -111,9 +111,3 @@ routes/
 - **Master Blade Layout** — `layouts/app.blade.php` with header & footer partials
 - **OMDb API Integration** — Service class with API key stored in `.env`
 - **Automated Tests** — 6 test functions (3 Feature + 3 Unit) using PHPUnit
-
----
-
-## 📩 Team Members
-
-See `Team_Members.txt` for full team details.
